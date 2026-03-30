@@ -1,0 +1,1 @@
+{"uuid":"a2e1e582-eaed-46f6-a6d7-e9d10c50d916","name":"Staging Test","children":["b0a811b9-844d-4c48-8603-771af3dd84b8"],"befores":[{"name":"setupAllure","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1774879106855,"stop":1774879106867}],"afters":[],"start":1774879106829,"stop":1774879141141}

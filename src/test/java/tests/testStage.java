@@ -17,7 +17,7 @@ public class testStage extends BaseTest {
 		DriverManager.getDriver().get(baseUrl);
 		loginPage = new LoginPage();
 		loginPage.enterUserName("practice");
-		loginPage.enterPassword("SuperSecretPassword!@");
+		loginPage.enterPassword("SuperSecretPassword!");
 		loginPage.clickOnLogin();
 
 		homePage = new HomePage();
@@ -27,7 +27,7 @@ public class testStage extends BaseTest {
 
 	@Test(groups = "smoke")
 	public void openGoogle() throws InterruptedException {
-		DriverManager.getDriver().get("");
+		DriverManager.getDriver().get("https://www.google.com");
 	}
 
 	@Test(groups = "smoke")
