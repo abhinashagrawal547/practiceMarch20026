@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="/ConfigReader (snapshot).java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/ConfigReader (snapshot).java" />
+              <option name="originalContent" value="package Utility;&#10;&#10;import java.io.*;&#10;import java.util.Properties;&#10;&#10;public class ConfigReader {&#10;&#9;private static Properties prop;&#10;&#9;static {&#10;&#9;&#9;try {&#10;&#9;&#9;&#9;prop = new Properties();&#10;&#9;&#9;&#9;try(InputStream input = ConfigReader.class.getClassLoader().getResourceAsStream(&quot;config.properties&quot;)) {&#10;&#9;&#9;&#9;&#9;if(input == null) {&#10;&#9;&#9;&#9;&#9;&#9;throw new RuntimeException(&quot;config.properties file not found in resources folder&quot;);&#10;&#9;&#9;&#9;&#9;}&#10;&#9;&#9;&#9;&#9;prop.load(input);&#10;&#9;&#9;&#9;}&#10;&#9;&#9;} catch (IOException e) {&#10;&#9;&#9;&#9;throw new RuntimeException(e);&#10;&#9;&#9;}&#10;&#9;}&#10;&#10;&#9;public static String getValue(String key){&#10;&#9;&#9;return prop.getProperty(key);&#10;&#9;}&#10;}&#10;" />
+              <option name="updatedContent" value="package Utility;&#10;&#10;import java.io.*;&#10;import java.util.Properties;&#10;&#10;public class ConfigReader {&#10;&#9;private static Properties prop;&#10;&#10;&#9;private static void loadProperties() {&#10;&#9;&#9;if (prop == null) {&#10;&#9;&#9;&#9;try {&#10;&#9;&#9;&#9;&#9;prop = new Properties();&#10;&#9;&#9;&#9;&#9;try(InputStream input = ConfigReader.class.getClassLoader().getResourceAsStream(&quot;config.properties&quot;)) {&#10;&#9;&#9;&#9;&#9;&#9;if(input == null) {&#10;&#9;&#9;&#9;&#9;&#9;&#9;throw new RuntimeException(&quot;config.properties file not found in resources folder&quot;);&#10;&#9;&#9;&#9;&#9;&#9;}&#10;&#9;&#9;&#9;&#9;&#9;prop.load(input);&#10;&#9;&#9;&#9;&#9;}&#10;&#9;&#9;&#9;} catch (IOException e) {&#10;&#9;&#9;&#9;&#9;throw new RuntimeException(e);&#10;&#9;&#9;&#9;}&#10;&#9;&#9;}&#10;&#9;}&#10;&#10;&#9;public static String getValue(String key){&#10;&#9;&#9;loadProperties();&#10;&#9;&#9;return prop.getProperty(key);&#10;&#9;}&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="/testng (snapshot).xml">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/testng (snapshot).xml" />
+              <option name="originalContent" value="&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;&#10;&lt;suite name=&quot;Basic practice suite&quot; parallel=&quot;methods&quot; thread-count=&quot;5&quot;&gt;&#10;    &lt;listeners&gt;&#10;        &lt;listener class-name=&quot;listeners.TestListener&quot; /&gt;&#10;        &lt;listener class-name=&quot;listeners.RetryListener&quot; /&gt;&#10;    &lt;/listeners&gt;&#10;&#10;    &lt;groups&gt;&#10;        &lt;run&gt;&#10;            &lt;include name=&quot;smoke&quot; /&gt;&#10;        &lt;/run&gt;&#10;    &lt;/groups&gt;&#10;&#10;    &lt;test name = &quot;Basic practice test&quot;&gt;&#10;        &lt;classes&gt;&#10;            &lt;class name=&quot;tests.test&quot; /&gt;&#10;        &lt;/classes&gt;&#10;    &lt;/test&gt;&#10;&lt;/suite&gt;" />
+              <option name="updatedContent" value="&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;&#10;&lt;suite name=&quot;Basic practice suite&quot; parallel=&quot;false&quot;&gt;&#10;    &lt;listeners&gt;&#10;        &lt;listener class-name=&quot;listeners.TestListener&quot; /&gt;&#10;        &lt;listener class-name=&quot;listeners.RetryListener&quot; /&gt;&#10;    &lt;/listeners&gt;&#10;&#10;    &lt;groups&gt;&#10;        &lt;run&gt;&#10;            &lt;include name=&quot;smoke&quot; /&gt;&#10;        &lt;/run&gt;&#10;    &lt;/groups&gt;&#10;&#10;    &lt;test name = &quot;Basic practice test&quot;&gt;&#10;        &lt;classes&gt;&#10;            &lt;class name=&quot;tests.test&quot; /&gt;&#10;        &lt;/classes&gt;&#10;    &lt;/test&gt;&#10;&lt;/suite&gt;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

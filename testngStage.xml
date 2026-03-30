@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Staging Test" parallel="none">
+    <listeners>
+        <listener class-name="listeners.TestListener" />
+        <listener class-name="listeners.RetryListener" />
+    </listeners>
+
+    <test name = "Staging test">
+        <classes>
+            <class name="tests.testStage" />
+        </classes>
+    </test>
+</suite>
